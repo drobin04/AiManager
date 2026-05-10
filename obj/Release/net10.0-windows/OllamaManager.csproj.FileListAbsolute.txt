@@ -1,0 +1,14 @@
+C:\Users\Douglas\Documents\GitHub\AiManager\bin\Release\net10.0-windows\OllamaManager.exe
+C:\Users\Douglas\Documents\GitHub\AiManager\bin\Release\net10.0-windows\OllamaManager.deps.json
+C:\Users\Douglas\Documents\GitHub\AiManager\bin\Release\net10.0-windows\OllamaManager.runtimeconfig.json
+C:\Users\Douglas\Documents\GitHub\AiManager\bin\Release\net10.0-windows\OllamaManager.dll
+C:\Users\Douglas\Documents\GitHub\AiManager\bin\Release\net10.0-windows\OllamaManager.pdb
+C:\Users\Douglas\Documents\GitHub\AiManager\obj\Release\net10.0-windows\OllamaManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Douglas\Documents\GitHub\AiManager\obj\Release\net10.0-windows\OllamaManager.AssemblyInfoInputs.cache
+C:\Users\Douglas\Documents\GitHub\AiManager\obj\Release\net10.0-windows\OllamaManager.AssemblyInfo.cs
+C:\Users\Douglas\Documents\GitHub\AiManager\obj\Release\net10.0-windows\OllamaManager.csproj.CoreCompileInputs.cache
+C:\Users\Douglas\Documents\GitHub\AiManager\obj\Release\net10.0-windows\OllamaManager.dll
+C:\Users\Douglas\Documents\GitHub\AiManager\obj\Release\net10.0-windows\refint\OllamaManager.dll
+C:\Users\Douglas\Documents\GitHub\AiManager\obj\Release\net10.0-windows\OllamaManager.pdb
+C:\Users\Douglas\Documents\GitHub\AiManager\obj\Release\net10.0-windows\OllamaManager.genruntimeconfig.cache
+C:\Users\Douglas\Documents\GitHub\AiManager\obj\Release\net10.0-windows\ref\OllamaManager.dll

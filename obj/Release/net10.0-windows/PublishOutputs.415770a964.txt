@@ -1,0 +1,5 @@
+C:\Users\Douglas\Documents\GitHub\AiManager\publish\OllamaManager.exe
+C:\Users\Douglas\Documents\GitHub\AiManager\publish\OllamaManager.dll
+C:\Users\Douglas\Documents\GitHub\AiManager\publish\OllamaManager.deps.json
+C:\Users\Douglas\Documents\GitHub\AiManager\publish\OllamaManager.runtimeconfig.json
+C:\Users\Douglas\Documents\GitHub\AiManager\publish\OllamaManager.pdb
